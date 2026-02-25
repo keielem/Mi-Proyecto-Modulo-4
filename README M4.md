@@ -29,3 +29,6 @@ lección 5:
 Se definió un array con tres objetos, y el array se recorrió usando forEach() y map() como estaba
 estipulado. Para forEach se decidió poner frase más personal para establecer la relación que tenían las propiedades. Para este caso, notar que eran dueños con sus respectivas mascotas.
 Y para map se hizo un nuevo array con las razas a las que pertenecían dichas mascotas.
+
+
+Repositorio: https://github.com/keielem/Mi-Proyecto-Modulo-4.git
